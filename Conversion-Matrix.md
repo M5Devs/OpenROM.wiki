@@ -23,6 +23,20 @@ XISO | ISO | extract-xiso | -x flag
 
 
 <p>All tools are bundled inside OpenROM — nothing to install separately.</p>
+
+---
+
+## BIN ↔ ISO — Read this first
+
+If you want to go from BIN to ISO or back, don't do it directly.
+Use CHD as the middle step:
+
+BIN/CUE → CHD:  chdman createcd -i game.cue -o game.chd
+CHD → ISO:      chdman extractdvd -i game.chd -o game.iso
+CHD → BIN/CUE:  chdman extractcd -i game.chd -o game.cue
+
+OpenROM handles all three in one click — no terminal needed.
+
 <hr>
 <p>→ [[Format Guide]]
 → [[Your First Conversion]]</p></body></html>
