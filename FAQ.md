@@ -47,3 +47,19 @@ Yes — Flatpak support is planned for v2.1. [[Follow the repo]](https://github.
 ## Why no RVZ support for GameCube?
 
 Dolphin already has a great built-in GUI for RVZ conversion — no reason to duplicate it. OpenROM focuses on tools that require terminal knowledge.
+
+---
+
+## Can I convert BIN to ISO directly?
+
+Short answer: don't.
+
+Direct BIN → ISO conversion strips audio tracks from multi-track games 
+(most PS1 games). Your game will launch but music and sound effects will 
+be gone or broken.
+
+The right way:
+BIN/CUE → CHD → ISO (if you really need ISO)
+
+OpenROM handles both steps. Just convert to CHD and stay there — 
+every modern emulator supports it and it's smaller anyway.
