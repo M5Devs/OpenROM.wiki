@@ -28,7 +28,7 @@ CHD | back to ISO/BIN | ✅
 CSO/ZSO | back to ISO | ✅
 
 
-<p>Full matrix → <a href="https://claude.ai/chat/Conversion-Matrix">Conversion Matrix</a></p>
+<p>Full matrix → [[Conversion Matrix]]</p>
 <hr>
 <h2>⚡ Quick Start (30 seconds)</h2>
 <ol>
@@ -42,10 +42,10 @@ CSO/ZSO | back to ISO | ✅
 <hr>
 <h2>Where to go next</h2>
 <ul>
-<li>New here? → <a href="https://claude.ai/chat/Your-First-Conversion">Your First Conversion</a></li>
-<li>Want to know which format to use? → <a href="https://claude.ai/chat/Format-Guide">Format Guide</a></li>
-<li>Something broke? → <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a></li>
-<li>Want to build from source? → <a href="https://claude.ai/chat/Installation">Installation</a></li>
+<li>New here? → [[Your First Conversion]]</li>
+<li>Want to know which format to use? → [[Format Guide]]</li>
+<li>Something broke? → [[Troubleshooting]]</li>
+<li>Want to build from source? → [[Installation]]</li>
 </ul></body></html># ⬡ Welcome to OpenROM
 
 > *"Stop fighting your tools. Start playing your games."*
@@ -88,13 +88,13 @@ OpenROM fixes all of that — batch processing, auto CUE generation, live progre
 | CHD | back to ISO/BIN | ✅ |
 | CSO/ZSO | back to ISO | ✅ |
 
-Full matrix → [[Conversion Matrix](https://claude.ai/chat/Conversion-Matrix)](Conversion-Matrix)
+Full matrix → [[Conversion Matrix]]
 
 ---
 
 ## ⚡ Quick Start (30 seconds)
 
-1. [[Download OpenROM](https://github.com/M5Devs/OpenROM/releases/latest)](https://github.com/M5Devs/OpenROM/releases/latest) for your OS
+1. [[Download OpenROM](https://github.com/M5Devs/OpenROM/releases/latest)] for your OS
 2. Open it
 3. Drag your ROM file into the DROP ZONE
 4. Pick your output format on the right
@@ -106,7 +106,7 @@ Done. No setup. No config. No command line.
 
 ## Where to go next
 
-- New here? → [[Your First Conversion](https://claude.ai/chat/Your-First-Conversion)](Your-First-Conversion)
-- Want to know which format to use? → [[Format Guide](https://claude.ai/chat/Format-Guide)](Format-Guide)
-- Something broke? → [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
-- Want to build from source? → [[Installation](https://claude.ai/chat/Installation)](Installation)
+- New here? → [[Your First Conversion]]
+- Want to know which format to use? → [[Format Guide]]
+- Something broke? → [[Troubleshooting]]
+- Want to build from source? → [[Installation]]
