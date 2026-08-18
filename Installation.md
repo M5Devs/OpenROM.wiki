@@ -6,7 +6,7 @@ OpenROM comes as a single file for every platform — no installer, no dependenc
 
 ## 🪟 Windows — just unzip & run
 
-1. Download **OpenROM_Windows_Portable.zip** from the [[latest release](https://github.com/M5Devs/OpenROM/releases/latest)](https://github.com/M5Devs/OpenROM/releases/latest)
+1. Download **OpenROM_Windows_Portable.zip** from the [[latest release](https://github.com/M5Devs/OpenROM/releases/latest)]
 2. Unzip it anywhere you like
 3. Double-click **OpenROM.exe**
 
@@ -16,7 +16,7 @@ OpenROM comes as a single file for every platform — no installer, no dependenc
 
 ## 🐧 Linux — AppImage one-liner
 
-1. Download **OpenROM_Linux_x86_64.AppImage** from the [[latest release](https://github.com/M5Devs/OpenROM/releases/latest)](https://github.com/M5Devs/OpenROM/releases/latest)
+1. Download **OpenROM_Linux_x86_64.AppImage** from the [[latest release](https://github.com/M5Devs/OpenROM/releases/latest)]
 2. Make it executable:
 
 ```bash
