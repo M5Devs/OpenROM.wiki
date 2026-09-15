@@ -1,42 +1,40 @@
 <html><head></head><body><h1>🔁 Conversion Matrix</h1>
 <p>Every conversion OpenROM supports, in one place.</p>
 <hr>
-<h2>Full Table</h2>
+<h2>Disc Image Conversions</h2>
 
 Input | Output | Tool | Notes
 -- | -- | -- | --
-ISO | CHD | chdman | createdvd
-ISO | CSO | maxcso | —
-ISO | ECM | ecm | —
+ISO | CHD | chdman | createcd for PS1/Dreamcast, createdvd for PS2/GC
+ISO | CSO | maxcso | PSP / PS2
+ISO | ZSO | maxcso | PSP / PS2
+ISO | ECM | ecm |  
 ISO | XISO | extract-xiso | Xbox only
+ISO | RVZ | nodtool | GameCube / Wii
 BIN | CHD | chdman | Auto-generates CUE if missing
-BIN | ECM | ecm | —
+BIN | ECM | ecm |  
 CUE | CHD | chdman | createcd
 GDI | CHD | chdman | Dreamcast
-IMG | CHD | chdman | createdvd
+IMG | CHD | chdman |  
 CHD | ISO | chdman | extractdvd
 CHD | BIN/CUE | chdman | extractcd
 CSO | ISO | maxcso | --decompress
 ZSO | ISO | maxcso | --decompress
 ECM | ISO / BIN | unecm | Auto-detects output format
-XISO | ISO | extract-xiso | -x flag
+XISO | Files | extract-xiso | Extracts to folder
+RVZ | ISO | nodtool | GameCube / Wii
+WIA | ISO | nodtool | GameCube / Wii
+WBFS | ISO | nodtool | Wii
+GCZ | ISO | nodtool | GameCube / Wii
 
-
-<p>All tools are bundled inside OpenROM — nothing to install separately.</p>
-
----
-
-## BIN ↔ ISO — Read this first
-
-If you want to go from BIN to ISO or back, don't do it directly.
-Use CHD as the middle step:
-
-BIN/CUE → CHD:  chdman createcd -i game.cue -o game.chd
-CHD → ISO:      chdman extractdvd -i game.chd -o game.iso
-CHD → BIN/CUE:  chdman extractcd -i game.chd -o game.cue
-
-OpenROM handles all three in one click — no terminal needed.
 
 <hr>
+<h2>Modded / Patched ISOs</h2>
+<p>If your ISO has been modded and the platform detection fails, use <code>--force-platform</code>:</p>
+<pre><code class="language-bash">openrom-core --input "modded_game.iso" --format CHD --force-platform PS2
+</code></pre>
+<p>Valid values: <code>PS1</code>, <code>PS2</code>, <code>PSP</code>, <code>GameCube</code>, <code>Wii</code>, <code>Xbox</code>, <code>Dreamcast</code>, <code>Saturn</code>, <code>Sega CD</code>, <code>PC-Engine CD</code>, <code>Neo Geo CD</code></p>
+<hr>
 <p>→ [[Format Guide]]
-→ [[Your First Conversion]]</p></body></html>
+→ [[Your First Conversion]]
+→ [[Patching Guide]]</p></body></html>
