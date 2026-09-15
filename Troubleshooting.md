@@ -9,7 +9,7 @@ OpenROM can't find chdman, maxcso, ecm, or another bundled tool.
 **Fix:**
 - Make sure the `assets/` folder is in the same directory as OpenROM
 - If running from source, make sure you cloned the full repo including assets
-- Check [[SECURITY.md](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md)](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md) for SHA256 checksums to verify your download
+- Check [SECURITY.md](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md) for SHA256 checksums to verify your download
 
 ---
 
@@ -52,7 +52,7 @@ This is a known false positive — see [[FAQ]] for the full explanation.
 
 **Quick fix:** add OpenROM's folder to your antivirus exclusions.
 
-Verify your download is genuine using SHA256 checksums in [[SECURITY.md](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md)](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md).
+Verify your download is genuine using SHA256 checksums in [SECURITY.md](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md).
 
 ---
 
@@ -60,7 +60,7 @@ Verify your download is genuine using SHA256 checksums in [[SECURITY.md](https:/
 
 Click **More info** → **Run anyway**.
 
-This is SmartScreen — OpenROM isn't signed because we're indie, not because it's unsafe. Your download is genuine if the SHA256 matches [[SECURITY.md](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md)](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md).
+This is SmartScreen — OpenROM isn't signed because we're indie, not because it's unsafe. Your download is genuine if the SHA256 matches [SECURITY.md](https://github.com/M5Devs/OpenROM/blob/main/SECURITY.md).
 
 ---
 
@@ -94,7 +94,7 @@ Then right-click the app → **Open** → **Open** again.
 
 **If Finder buttons don't work or you get "Operation not permitted":**
 
-This affects the macOS ARM build before v2.7.1. The fix is already in the latest release — download it from [[GitHub](https://github.com/M5Devs/OpenROM/releases/latest)](https://github.com/M5Devs/OpenROM/releases/latest).
+This affects the macOS ARM build before v2.7.1. The fix is already in the latest release — download it from [GitHub](https://github.com/M5Devs/OpenROM/releases/latest).
 
 If you're on v2.7.1+ and still seeing this, run:
 ```bash
@@ -118,7 +118,7 @@ codesign --deep --force --sign - /Applications/OpenROM.app
 
 ## Something else?
 
-Open an issue on [[GitHub](https://github.com/M5Devs/OpenROM/issues)](https://github.com/M5Devs/OpenROM/issues) with:
+Open an issue on [GitHub](https://github.com/M5Devs/OpenROM/issues) with:
 1. Your OS and version
 2. The OpenROM version
 3. The full terminal log from the failed conversion
